@@ -1,6 +1,6 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 >
-> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/health-storage/), or [browse all samples](https://explore-in-hmos.github.io/).
+> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/health-storage/), or [browse all samples](https://explore-in-hmos.github.io/). New here? Read the [introduction article](https://medium.com/huawei-developers/600-open-source-samples-for-building-harmonyos-apps-24bbb370caf6).
 
 # HealthStorage App
 HealthStorage is a smart and secure health-tracking application designed to help users monitor essential daily metrics with ease. By subscribing to either the Essential or Extra package, users gain access to real-time heart rate and step count tracking. All collected data is stored locally on the device, ensuring full privacy and complete user control.
